@@ -1,8 +1,8 @@
 # gitshubham-demo
 
 This is my first git 
-this is for my use 
-    i will do it
+<br>this is for my use </br>
+<h1> i will do it</h1>
 <h1>
   <br> NAME:- Shubham singh (shivam)
 </h1>
